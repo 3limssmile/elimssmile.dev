@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elimssmile.dev/sitemap.xml

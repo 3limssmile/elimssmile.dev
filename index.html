@@ -1,1 +1,250 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>elimssmile</title> <style> body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background-color: #000000; color: #ffffff; } </style> </head> <body> <h1>🚧 Website Under Construction 🚧</h1> <p>Soon&trade;</p> </body> </html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>elimssmile</title>
+    <meta
+      name="description"
+      content="Hi, I'm Piotr, known as elimssmile. I build web tools for the games and Discord servers I hang out in, like Discord Profile Editor, and translate mods into Polish."
+    />
+    <meta name="theme-color" content="#f2b66d" />
+    <link rel="canonical" href="https://elimssmile.dev/" />
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="elimssmile.dev" />
+    <meta property="og:url" content="https://elimssmile.dev/" />
+    <meta property="og:title" content="I build web tools for game communities" />
+    <meta
+      property="og:description"
+      content="Hi, I'm Piotr, known as elimssmile. Discord Profile Editor, SCP:SL Admin Tools and Polish mod translations."
+    />
+    <meta property="og:image" content="https://elimssmile.dev/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="I build web tools for game communities. Piotr, known as elimssmile, with screenshots of Discord Profile Editor and SCP:SL Admin Tools" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://elimssmile.dev/",
+        "name": "Piotr (elimssmile)",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Piotr",
+          "alternateName": "elimssmile",
+          "url": "https://elimssmile.dev/",
+          "image": "https://elimssmile.dev/avatar.png",
+          "email": "mailto:hello@elimssmile.dev",
+          "address": { "@type": "PostalAddress", "addressLocality": "Olsztyn", "addressCountry": "PL" },
+          "sameAs": ["https://github.com/3limssmile", "https://discord.com/users/757189799013515276"]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header wrap" id="top">
+      <a class="logo" href="#top">elimssmile</a>
+      <nav class="nav" aria-label="Sections">
+        <a class="nav-extra" href="#projects">Projects</a>
+        <a class="nav-extra" href="#team">Team project</a>
+        <a class="nav-extra" href="#translations">Translations</a>
+        <a href="#contact">Say hi</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <h1 id="hero-title">I build web tools for game communities.</h1>
+          <div class="hero-who">
+            <p>Hi, I'm Piotr, known as elimssmile. They're for the games and Discord servers I hang out in. I also translate mods into Polish.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#projects">View projects</a>
+            <span class="hero-links">
+              <a class="tap" href="https://discord.com/users/757189799013515276">Discord</a>
+              <a class="tap" href="https://github.com/3limssmile">GitHub</a>
+            </span>
+          </div>
+        </div>
+        <figure class="hero-profile">
+          <iframe src="/card.html" title="My Discord profile, rebuilt by Discord Profile Editor" width="420" height="540"></iframe>
+          <figcaption>My Discord profile, rebuilt by <a href="https://dc.elimssmile.dev">Discord Profile Editor</a>.</figcaption>
+        </figure>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <article class="project" id="discord-profile-editor" aria-labelledby="dpe-title">
+          <div class="row wrap project-head">
+            <h2 class="label" id="projects-title">Projects</h2>
+            <div class="project-intro">
+              <h3 class="title" id="dpe-title">Discord Profile Editor</h3>
+              <p class="pitch">Try a Discord profile before you change it.</p>
+              <p class="buttons">
+                <a class="btn btn-light" href="https://dc.elimssmile.dev">Open <span aria-hidden="true">↗</span></a>
+                <a class="btn btn-dark" href="https://github.com/3limssmile/Discord-Profile-Editor">Code <span aria-hidden="true">↗</span></a>
+              </p>
+            </div>
+          </div>
+          <figure class="shot-main shot-right">
+            <video data-loop muted loop playsinline preload="none" poster="/work/dc-editor-poster.webp" width="1600" height="1000" aria-label="Discord Profile Editor with my profile: the app theme, profile colours, a profile effect and the name effect change in turn">
+              <source src="/work/dc-editor.webm" type='video/webm; codecs="av01.0.08M.08"' />
+              <source src="/work/dc-editor.mp4" type="video/mp4" />
+            </video>
+            <figcaption>App theme, profile colours, a profile effect and the name style, changed live. Unofficial fan project, never changes your account.</figcaption>
+          </figure>
+          <div class="row wrap">
+            <div class="details">
+              <figure class="shot-side">
+                <img src="/work/dc-effect.webp" alt="Full profile in the editor with a profile effect of a moon and crows playing over the left column" width="880" height="550" loading="lazy" />
+                <figcaption>Profile effects play the same layers Discord does.</figcaption>
+              </figure>
+              <div class="facts">
+                <div class="checked">
+                  <h4>Why it matches Discord</h4>
+                  <p>Built from Discord's own client markup, its CSS trimmed to the classes the editor uses, and its colour formulas. Nothing is redrawn from screenshots.</p>
+                </div>
+                <p class="muted">Avatar, banner, theme colours, effects, badges and widgets together, in the full profile and the popout.</p>
+                <dl>
+                  <div><dt>Stack</dt><dd>JavaScript, CSS, Discord OAuth2, Python build scripts</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project-2" id="scpsl-admin-tools" aria-labelledby="sl-title">
+          <div class="row wrap project-head">
+            <div class="project-intro">
+              <h3 class="title" id="sl-title">SCP:SL Admin Tools</h3>
+              <p class="pitch">Four tools for SCP: Secret Laboratory server admins.</p>
+              <p class="buttons">
+                <a class="btn btn-light" href="https://sl.elimssmile.dev">Open <span aria-hidden="true">↗</span></a>
+                <a class="btn btn-dark" href="https://github.com/3limssmile/SL-Admin-Tools">Code <span aria-hidden="true">↗</span></a>
+              </p>
+            </div>
+          </div>
+          <figure class="shot-main shot-left">
+            <video data-loop muted loop playsinline preload="none" poster="/work/sl-keycard-poster.webp" width="1600" height="1000" aria-label="Keycard creator: the 3D keycard turns while the holder name, tint colour, access levels and card type change">
+              <source src="/work/sl-keycard.webm" type='video/webm; codecs="av01.0.08M.08"' />
+              <source src="/work/sl-keycard.mp4" type="video/mp4" />
+            </video>
+            <figcaption>The keycard creator. Drag to turn the 3D model, every field updates it live.</figcaption>
+          </figure>
+          <div class="row wrap">
+            <div class="details details-reverse">
+              <div class="facts">
+                <div class="checked">
+                  <h4>Why it matches the game</h4>
+                  <p>Keycard models, fonts and voice clips come from the game files. Previews were compared with <span class="nowrap">in-game</span> captures, and the rank builder against the game's config parser.</p>
+                </div>
+                <ol class="muted">
+                  <li>Rich-text broadcast editor</li>
+                  <li>Custom keycards with a 3D preview</li>
+                  <li>CASSIE announcements with the game's voice lines and WAV export</li>
+                  <li>Rank and badge builder for config_remoteadmin.txt with an <span class="nowrap">in-game</span> badge preview</li>
+                </ol>
+                <dl>
+                  <div><dt>Stack</dt><dd>React, Vite, Three.js, Web Audio</dd></div>
+                </dl>
+              </div>
+              <figure class="shot-side">
+                <img src="/work/sl-tools.webp" alt="SCP:SL Admin Tools home page with live previews of the broadcast, keycard, CASSIE and ranks tools" width="1280" height="800" loading="lazy" />
+                <figcaption>All four tools, each with a live preview.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="row wrap section" id="team" aria-labelledby="team-title">
+        <h2 class="label" id="team-title">Team project</h2>
+        <div class="case">
+          <div class="project-intro">
+            <h3 class="title">School admissions system</h3>
+            <p class="pitch">Desktop app a high school admissions committee uses to score, rank and admit candidates.</p>
+            <p class="team">Built with <a href="https://github.com/szyma1">szyma1</a> and <a href="https://github.com/Wiwerna">Wiwerna</a>, April to October 2026. I wrote the first version of the app and later its network mode, where several people edit the same candidate list at once. More than half of the code in it today is mine. The code is private.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="row wrap section" id="translations" aria-labelledby="translations-title">
+        <h2 class="label" id="translations-title">Polish translations</h2>
+        <ul class="cards">
+          <li>
+            <h3>Starlight</h3>
+            <p>Android launcher for Among Us mods, 100k+ downloads on Google Play.</p>
+            <a href="https://weblate.allofus.dev/user/elimssmile/">Weblate profile, 306 translated strings&nbsp;<span aria-hidden="true">↗</span></a>
+          </li>
+          <li>
+            <h3>HaulMP</h3>
+            <p>Multiplayer mod for a truck driving game.</p>
+            <a href="https://forum.haulmp.com/u/elimssmile">Translator role on the forum&nbsp;<span aria-hidden="true">↗</span></a>
+          </li>
+          <li>
+            <h3>Taj Mod</h3>
+            <p>Fan remake mod of SCP: Secret Laboratory. Community Translations role on the official Discord.</p>
+            <a href="https://store.steampowered.com/app/4223460/Taj_Mod/">Steam page&nbsp;<span aria-hidden="true">↗</span></a>
+          </li>
+          <li>
+            <h3>Food Expiration Dates</h3>
+            <p>Open source Android app.</p>
+            <a href="https://github.com/lorenzovngl/FoodExpirationDates/pull/149">Merged translation, pull request #149&nbsp;<span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="row wrap section section-small" id="smaller" aria-labelledby="smaller-title">
+        <h2 class="label" id="smaller-title">Smaller things</h2>
+        <ul class="small-list">
+          <li><a class="strong" href="https://github.com/3limssmile/GeoguessrBot">GeoguessrBot</a> <span class="muted">Discord bot that ran sign-ups for a GeoGuessr tournament: partner pick, registration form, moderator review. TypeScript, discord.js, MongoDB.</span></li>
+          <li><a class="strong" href="https://github.com/3limssmile/RozwiazaniaArkuszy-INF.03">INF.03 SQL solutions</a> <span class="muted">My solutions to the SQL part of 27 Polish IT vocational exam sheets.</span></li>
+          <li>
+            <b class="strong">Contributions to an INF.03 exam archive</b> <span class="muted">Added an exam with its solution, supplied missing files, fixed a broken SQL import.</span>
+            <span class="prs"><a href="https://github.com/Chr1skyy/Egzamin-Zawodowy-E14-EE09-INF03/pull/10">PR #10</a><a href="https://github.com/Chr1skyy/Egzamin-Zawodowy-E14-EE09-INF03/pull/11">PR #11</a><a href="https://github.com/Chr1skyy/Egzamin-Zawodowy-E14-EE09-INF03/pull/13">PR #13</a></span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="wrap section" id="about" aria-labelledby="about-title">
+        <div class="about">
+          <div class="about-head">
+            <img class="avatar avatar-lg" src="/avatar.png" alt="" width="132" height="132" loading="lazy" />
+            <h2 class="label" id="about-title">About me</h2>
+          </div>
+          <p>Student from Olsztyn, Poland. When I'm not coding, I play games and sometimes translate mods into Polish.</p>
+        </div>
+      </section>
+
+      <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-card">
+          <h2 class="label" id="contact-title">Say hi</h2>
+          <a class="email" href="https://discord.com/users/757189799013515276">elimssmile on Discord</a>
+          <p>Found a bug, got an idea for a tool, or want a mod in Polish? My DMs are open. Email works too: <a href="mailto:hello@elimssmile.dev">hello@elimssmile.dev</a>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <span>© 2026 elimssmile</span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://discord.com/users/757189799013515276">Discord</a>
+        <a href="https://github.com/3limssmile">GitHub</a>
+        <a href="mailto:hello@elimssmile.dev">Email</a>
+      </nav>
+    </footer>
+    <script src="/main.js" defer></script>
+  </body>
+</html>
